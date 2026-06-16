@@ -1,0 +1,137 @@
+import type { Product, SpecRow } from '../types/product'
+
+export const products: Product[] = [
+  {
+    id: 'iphone-15-pro',
+    name: 'iPhone 15 Pro',
+    brand: 'Apple',
+    imageUrl: 'https://images.unsplash.com/photo-1696446702183-cbd13d78e1e7?w=400&q=80',
+    specs: {
+      price: 999,
+      storage: 256,
+      ram: 8,
+      screenSize: 6.1,
+      processor: 'A17 Pro',
+      battery: 3274,
+      camera: 48,
+    },
+  },
+  {
+    id: 'galaxy-s24-ultra',
+    name: 'Galaxy S24 Ultra',
+    brand: 'Samsung',
+    imageUrl: 'https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=400&q=80',
+    specs: {
+      price: 1299,
+      storage: 512,
+      ram: 12,
+      screenSize: 6.8,
+      processor: 'Snapdragon 8 Gen 3',
+      battery: 5000,
+      camera: 200,
+    },
+  },
+  {
+    id: 'pixel-8-pro',
+    name: 'Pixel 8 Pro',
+    brand: 'Google',
+    imageUrl: 'https://images.unsplash.com/photo-1605236453806-6ff36851218e?w=400&q=80',
+    specs: {
+      price: 999,
+      storage: 128,
+      ram: 12,
+      screenSize: 6.7,
+      processor: 'Tensor G3',
+      battery: 5050,
+      camera: 50,
+    },
+  },
+  {
+    id: 'oneplus-12',
+    name: 'OnePlus 12',
+    brand: 'OnePlus',
+    imageUrl: 'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&q=80',
+    specs: {
+      price: 799,
+      storage: 256,
+      ram: 16,
+      screenSize: 6.82,
+      processor: 'Snapdragon 8 Gen 3',
+      battery: 5400,
+      camera: 50,
+    },
+  },
+  {
+    id: 'xiaomi-14-pro',
+    name: 'Xiaomi 14 Pro',
+    brand: 'Xiaomi',
+    imageUrl: 'https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=400&q=80',
+    specs: {
+      price: 899,
+      storage: 512,
+      ram: 12,
+      screenSize: 6.73,
+      processor: 'Snapdragon 8 Gen 3',
+      battery: 4880,
+      camera: 50,
+    },
+  },
+  {
+    id: 'nothing-phone-2',
+    name: 'Nothing Phone (2)',
+    brand: 'Nothing',
+    imageUrl: 'https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=400&q=80',
+    specs: {
+      price: 599,
+      storage: 256,
+      ram: 12,
+      screenSize: 6.7,
+      processor: 'Snapdragon 8+ Gen 1',
+      battery: 4700,
+      camera: 50,
+    },
+  },
+  {
+    id: 'asus-rog-phone-8',
+    name: 'ROG Phone 8 Pro',
+    brand: 'Asus',
+    imageUrl: 'https://images.unsplash.com/photo-1567581935884-3349723552ca?w=400&q=80',
+    specs: {
+      price: 1199,
+      storage: 1024,
+      ram: 24,
+      screenSize: 6.78,
+      processor: 'Snapdragon 8 Gen 3',
+      battery: 5500,
+      camera: 50,
+    },
+  },
+  {
+    id: 'sony-xperia-1-v',
+    name: 'Xperia 1 V',
+    brand: 'Sony',
+    imageUrl: 'https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?w=400&q=80',
+    specs: {
+      price: 1399,
+      storage: 256,
+      ram: 12,
+      screenSize: 6.5,
+      processor: 'Snapdragon 8 Gen 2',
+      battery: 5000,
+      camera: 48,
+    },
+  },
+]
+
+/** Defines the comparison-table rows and how each spec is rendered. */
+export const specRows: SpecRow[] = [
+  { key: 'price', label: 'Price', format: (v) => `$${Number(v).toLocaleString()}` },
+  { key: 'storage', label: 'Storage', format: (v) => `${v} GB` },
+  { key: 'ram', label: 'RAM', format: (v) => `${v} GB` },
+  { key: 'screenSize', label: 'Screen Size', format: (v) => `${v}"` },
+  { key: 'processor', label: 'Processor', format: (v) => String(v) },
+  { key: 'battery', label: 'Battery', format: (v) => `${Number(v).toLocaleString()} mAh` },
+  { key: 'camera', label: 'Main Camera', format: (v) => `${v} MP` },
+]
+
+export const MAX_COMPARE = 3
